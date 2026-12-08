@@ -1,0 +1,59 @@
+Company: Acme Corporation
+Policy ID: ONB-003
+Title: Mentorship Program
+Effective Date: 2025-01-15
+Owner: People Development
+Contact: mentorship@acme-corp.com
+
+1. PURPOSE
+Pair employees with senior leaders for long-term career development (different from buddy program).
+
+2. ELIGIBILITY
+- Mentees: 1+ year tenure, good performance.
+- Mentors: Director-level or above, 3+ years tenure.
+
+3. MATCHING PROCESS
+- Applications open January and July.
+- Matching by People Development based on goals.
+- 12-month commitment.
+- Kickoff meeting organized by HR.
+
+4. STRUCTURE
+- Monthly 1-hour sessions.
+- Quarterly goal check-ins.
+- Annual review with People Development.
+
+5. MENTEE RESPONSIBILITIES
+- Come prepared with agenda.
+- Set 2–3 SMART goals.
+- Act on advice.
+- Provide feedback.
+
+6. MENTOR RESPONSIBILITIES
+- Share experience and network.
+- Challenge assumptions.
+- Make introductions.
+- Confidential and honest guidance.
+
+7. TOPICS COVERED
+- Career progression
+- Leadership skills
+- Navigating organization
+- Technical depth vs breadth
+- Work-life balance
+- Imposter syndrome
+
+8. PROGRAM EVENTS
+Quarterly all-cohort events (networking + panel discussions).
+
+9. COMPLETION
+After 12 months, formal match ends. Informal mentorship can continue.
+
+10. FEEDBACK
+Anonymous survey at 6 and 12 months. NPS target: 50+.
+
+11. RECOGNITION
+Mentors recognized at annual leadership dinner.
+
+12. QUESTIONS
+Email mentorship@acme-corp.com.

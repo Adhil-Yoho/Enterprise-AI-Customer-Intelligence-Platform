@@ -1,0 +1,41 @@
+Company: Acme Corporation
+Policy ID: SL-001
+Title: Sales Commission Plan
+Effective Date: 2025-01-01
+Owner: Sales Operations
+Contact: sales-ops@acme-corp.com
+
+1. ELIGIBLE ROLES
+Account Executives (AE), Sales Development Reps (SDR), Sales Engineers (SE), Sales Managers.
+
+2. COMMISSION STRUCTURE
+
+Role | Base:Variable | On-Target Earnings Example
+AE   | 60:40         | $120K base + $80K commission = $200K
+SDR  | 70:30         | $70K base + $30K = $100K
+SE   | 80:20         | $120K base + $30K = $150K
+Mgr  | 65:35         | $130K base + $70K = $200K
+
+3. AE COMMISSION RATES
+- 0–50% of quota: 8% of ACV
+- 51–100% of quota: 12% of ACV
+- 101–150% of quota: 15% of ACV (accelerator)
+- 151%+ of quota: 20% of ACV
+
+4. PAYMENT TIMING
+Commissions paid monthly, 30 days after deal closes and is invoiced.
+
+5. CLAWBACKS
+If a customer churns within 90 days of close, commission is clawed back at 100%. Within 91–180 days: 50% clawback.
+
+6. DEAL REGISTRATION
+Deals must be registered in Salesforce at least 30 days before close to qualify for full commission.
+
+7. SPLITS
+Multiple reps on a deal: split proportionally (min 10% per rep). Documented in Salesforce.
+
+8. DISCOUNTS
+Deals discounted over 25% require VP approval. Commission on discounted portion is reduced by 25%.
+
+9. QUOTA SETTING
+Annual quotas assigned by January 31. Quotas based on territory, historical performance, and market opportunity.

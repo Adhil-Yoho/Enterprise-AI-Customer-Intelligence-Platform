@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI Platform</title>
+    <link rel="stylesheet" href="/static/styles.css">
+
+    <style>
+        [hidden] {
+            display: none !important;
+        }
+
+        .login-screen {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: #f3f4f6;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 420px;
+            padding: 32px;
+            border-radius: 14px;
+            background: white;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .login-card h1 {
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+
+        .login-card p {
+            color: #64748b;
+            margin-bottom: 24px;
+        }
+
+        .login-card label {
+            display: block;
+            margin: 14px 0 6px;
+            font-weight: 600;
+        }
+
+        .login-card input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        .login-card button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            border: none;
+            border-radius: 7px;
+            background: #2563eb;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .login-card button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .login-error {
+            color: #dc2626;
+            margin-top: 14px;
+            font-size: 14px;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-left: auto;
+            margin-right: 12px;
+            color: #475569;
+            font-size: 14px;
+        }
+
+        #logout-button {
+            padding: 9px 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            background: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="login-screen" class="login-screen">
+
+        <div class="login-card">
+
+            <h1>Enterprise AI</h1>
+
+            <p>Sign in to Customer Intelligence Platform</p>
+
+            <form id="login-form">
+
+                <label for="login-username">Username</label>
+
+                <input
+                    id="login-username"
+                    type="text"
+                    autocomplete="username"
+                    required
+                    maxlength="100"
+                >
+
+                <label for="login-password">Password</label>
+
+                <input
+                    id="login-password"
+                    type="password"
+                    autocomplete="current-password"
+                    required
+                    maxlength="200"
+                >
+
+                <button id="login-button" type="submit">
+                    Sign in
+                </button>
+
+                <p
+                    id="login-error"
+                    class="login-error"
+                    role="alert"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <div id="app-shell" class="app-shell" hidden>
+
+        <aside class="sidebar">
+
+            <div class="brand">
+
+                <div class="brand-icon">AI</div>
+
+                <div>
+                    <h2>Enterprise AI</h2>
+                    <small>Customer Intelligence</small>
+                </div>
+
+            </div>
+
+            <button id="new-chat" class="new-chat">
+                + New conversation
+            </button>
+
+            <nav>
+
+                <button class="nav-item active" data-view="chat">
+                    AI Assistant
+                </button>
+
+                <button class="nav-item" data-view="approvals">
+                    Approvals
+                </button>
+
+                <button class="nav-item" data-view="history">
+                    Conversation history
+                </button>
+
+            </nav>
+
+            <div class="sidebar-footer">
+
+                <span class="status-dot"></span>
+
+                API connection
+
+                <span id="api-status">Checking...</span>
+
+            </div>
+
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1 id="page-title">AI Assistant</h1>
+
+                    <p>
+                        Enterprise operations and customer intelligence
+                    </p>
+                </div>
+
+                <div class="user-info">
+                    <span id="current-user"></span>
+                    <span id="current-role"></span>
+                </div>
+
+                <button id="refresh-button" class="secondary-button">
+                    Refresh
+                </button>
+
+                <button id="logout-button" type="button">
+                    Logout
+                </button>
+
+            </header>
+
+
+            <section id="chat-view" class="view active">
+
+                <div class="chat-panel">
+
+                    <div class="conversation-meta">
+
+                        <span>Conversation ID:</span>
+
+                        <span id="conversation-id">
+                            Not created yet
+                        </span>
+
+                        <button
+                            id="copy-conversation-id"
+                            type="button"
+                        >
+                            Copy ID
+                        </button>
+
+                    </div>
+
+
+                    <div id="messages" class="messages">
+
+                        <div class="welcome-message">
+
+                            <div class="welcome-icon">✦</div>
+
+                            <h2>How can I help you today?</h2>
+
+                            <p>
+                                Ask questions about enterprise operations,
+                                policies and business information.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <form id="chat-form" class="chat-form">
+
+                        <textarea
+                            id="message-input"
+                            placeholder="Ask your enterprise AI assistant..."
+                            rows="2"
+                            required
+                            maxlength="5000"
+                        ></textarea>
+
+                        <div class="chat-form-footer">
+
+                            <small>
+                                AI responses may require human approval
+                                for sensitive actions.
+                            </small>
+
+                            <button id="send-button" type="submit">
+                                Send
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                    <p id="chat-error" class="error-message"></p>
+
+                </div>
+
+            </section>
+
+
+            <section id="approvals-view" class="view">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Pending approvals</h2>
+
+                        <p>
+                            Review operations that require human authorization.
+                        </p>
+                    </div>
+
+                    <span id="approval-count" class="count-badge">
+                        0 pending
+                    </span>
+
+                </div>
+
+                <div id="approvals-list" class="approval-list">
+
+                    <p class="muted">Loading approvals...</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- HISTORY -->
+
+            <section id="history-view" class="view">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Conversation history</h2>
+
+                        <p>
+                            Load a previous conversation using its conversation ID.
+                        </p>
+                    </div>
+
+                </div>
+
+                <form id="history-form" class="history-form">
+
+                    <input
+                        id="history-id"
+                        type="text"
+                        placeholder="Enter conversation UUID"
+                        required
+                    >
+
+                    <button type="submit">
+                        Load history
+                    </button>
+
+                </form>
+
+                <div id="history-result" class="history-result"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>

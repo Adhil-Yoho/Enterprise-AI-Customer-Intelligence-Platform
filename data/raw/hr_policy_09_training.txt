@@ -1,0 +1,38 @@
+Company: Acme Corporation
+Policy ID: HR-009
+Title: Learning & Development Budget
+Effective Date: 2025-01-01
+Owner: People Development
+Contact: learning@acme-corp.com
+
+1. ANNUAL BUDGET
+Each full-time employee receives $2,500 per year for professional development. Funds reset on January 1 and do not roll over.
+
+2. ELIGIBLE EXPENSES
+- Online courses (Coursera, Udemy, Pluralsight)
+- Professional certifications (AWS, PMP, CFA, etc.)
+- Industry conferences (registration + travel)
+- Technical books and subscriptions
+- Coaching and mentoring programs
+
+3. INELIGIBLE
+- Personal interest courses unrelated to role
+- Duplicate certifications already held
+- Equipment (use IT procurement instead)
+
+4. CERTIFICATION BONUS
+Employees who pass eligible certifications earn a one-time bonus:
+- Foundational certs: $500
+- Professional certs: $1,000
+- Expert/architect certs: $2,000
+
+5. STUDY TIME
+Employees receive up to 8 paid study hours per month for active certifications.
+
+6. APPROVAL PROCESS
+Submit request via learning portal. Manager approval required for expenses over $500. Expenses over $1,500 require department head sign-off.
+
+7. TUITION REIMBURSEMENT
+Separate from the $2,500 budget, employees may request up to $10,000/year for accredited degree programs. Requires 1-year commitment post-completion.
+
+Contact learning@acme-corp.com for pre-approval.

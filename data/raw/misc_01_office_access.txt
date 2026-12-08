@@ -1,0 +1,52 @@
+Company: Acme Corporation
+Policy ID: MISC-001
+Title: 24/7 Office Access
+Effective Date: 2025-01-01
+Owner: Facilities & Security
+Contact: security@acme-corp.com
+
+1. ELIGIBILITY
+24/7 badge access granted to:
+- Employees with manager approval
+- On-call engineers (automatic)
+- Facilities staff
+- Executives
+
+2. PROCESS
+Request 24/7 access at facilities.acme-corp.com. Requires manager approval. Grants added within 24 hours.
+
+3. SAFETY
+- Do not enter the office alone after 10 PM without informing someone (Slack #safety-checkin).
+- Parking garage access after 8 PM requires security escort.
+- Panic buttons at reception and on floor 1.
+
+4. RESPONSIBILITIES
+- Lock doors behind you.
+- Do not prop doors open.
+- Report suspicious persons to security.
+- Turn off lights in unused areas.
+
+5. RESTRICTED AREAS
+Server rooms, finance offices, executive wing require separate access. Contact security for details.
+
+6. REVOCATION
+Access revoked upon:
+- Termination
+- Role change
+- Security concern
+- Policy violation
+
+7. TRACKING
+All badge swipes logged. Reviewed monthly for anomalies.
+
+8. VISITORS
+Visitors never have 24/7 access. Must be escorted.
+
+9. LOST BADGE
+Report immediately. Replacement issued within 4 hours during business, next day after hours.
+
+10. EMERGENCY
+Call +1-800-555-0177 (24/7 security).
+
+11. RESPONSIBILITY
+Employees are responsible for anyone they badge in. Do not let tailgaters in.

@@ -1,0 +1,53 @@
+Company: Acme Corporation
+Policy ID: SUP-006
+Title: Ticket Macros & Automation Rules
+Effective Date: 2025-01-10
+Owner: Support Operations
+Contact: support-ops@acme-corp.com
+
+1. MACRO LIBRARY
+Common macros available in the ticketing system (Zendesk):
+- Password reset instructions
+- Refund received
+- Feature request logged
+- Bug triaged
+- Escalated to engineering
+- Account upgrade confirmed
+
+2. AUTOMATION TRIGGERS
+- New ticket → auto-assign by queue and skill.
+- Ticket idle 48 hours → reminder to agent.
+- Customer replies → reassign to previous agent.
+- VIP customer → priority boost + CSM notification.
+- Keyword "refund" → tag + billing queue.
+
+3. AUTO-CLOSE
+- P4 tickets: auto-close after 5 days of no customer response.
+- P3 tickets: auto-close after 10 days.
+- P1/P2: no auto-close.
+
+4. ROUTING RULES
+
+Ticket type        | Queue
+Billing            | Billing Team
+Technical bug      | Support Engineering
+Feature request    | Product Team
+Account/security   | Security Team
+Onboarding         | Customer Success
+
+5. ESCALATION AUTOMATION
+- SLA breach 25% → escalate to L2.
+- 3 reopenings → escalate to manager.
+- Customer sentiment negative → flag for QA review.
+
+6. SLA TRACKING
+Automated SLA timer per ticket priority. Breach notifications sent to manager.
+
+7. INTEGRATIONS
+- Salesforce: customer context auto-loaded.
+- Slack: war-room channel for SEV-1.
+- Jira: bug tickets auto-created.
+- PagerDuty: on-call rotation for SEV-1/2.
+
+8. REPORTING
+Weekly metrics dashboard: volume, SLA, CSAT, reopen rate, resolution time.

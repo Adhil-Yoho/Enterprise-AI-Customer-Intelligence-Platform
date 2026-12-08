@@ -1,0 +1,53 @@
+Company: Acme Corporation
+Policy ID: OPS-003
+Title: Business Continuity Plan (BCP)
+Effective Date: 2025-01-15
+Owner: Risk & Operations
+Contact: bcp@acme-corp.com
+
+1. PURPOSE
+Ensure critical business functions continue during disruptions (natural disaster, cyber attack, pandemic, etc.).
+
+2. CRITICAL FUNCTIONS
+- Customer authentication and login
+- Payment processing
+- Customer support chat/email
+- Core API services
+- Data storage and retrieval
+
+3. BIA (BUSINESS IMPACT ANALYSIS)
+Function               | RTO    | RPO
+Authentication         | 1 hour | 15 min
+Payment processing     | 2 hours| 15 min
+Support chat           | 4 hours| 1 hour
+Core APIs              | 1 hour | 5 min
+Marketing site         | 24 hours| 24 hours
+
+4. RECOVERY STRATEGIES
+- Primary data center: AWS us-east-1
+- Secondary: AWS us-west-2 (warm standby)
+- Failover: automated for core services
+- DNS: Route 53 with health checks
+
+5. COMMUNICATION PLAN
+- Internal: Slack #incident channel + email
+- Customers: status.acme-corp.com + email
+- Press: PR team only
+- Regulators: Legal + Compliance
+
+6. ALTERNATE WORK ARRANGEMENTS
+All employees remote-capable via VPN. No single point of failure for on-site roles.
+
+7. TESTING
+- Quarterly tabletop exercises
+- Semi-annual failover drills
+- Annual full BCP test
+
+8. SUPPLY CHAIN
+Critical vendors identified. Backup vendors qualified for key services.
+
+9. EMPLOYEE SAFETY
+Priority 1 during any disaster. HR conducts welfare checks within 24 hours of major event.
+
+10. PLAN MAINTENANCE
+Reviewed annually or after major changes. Version-controlled document.

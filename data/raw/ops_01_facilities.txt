@@ -1,0 +1,49 @@
+Company: Acme Corporation
+Policy ID: OPS-001
+Title: Facilities & Office Access
+Effective Date: 2025-01-01
+Owner: Facilities
+Contact: facilities@acme-corp.com
+
+1. OFFICE HOURS
+- Main office: 7 AM – 8 PM Mon–Fri.
+- After hours access requires badge + approval.
+- Weekend access: request via facilities@acme-corp.com 48 hours in advance.
+
+2. BADGE ACCESS
+- Badges issued by security on Day 1.
+- Report lost badges immediately; replacement $25 fee.
+- Do not share badges or prop doors open.
+
+3. VISITORS
+- All visitors sign in at reception.
+- Visitor badges must be worn visibly.
+- Escort required at all times for visitors.
+- Do not grant building access to visitors.
+
+4. MEETING ROOMS
+- Book via calendar (Outlook room finder).
+- 15-minute grace period before no-show release.
+- Clean up after use; report damage to facilities.
+
+5. PARKING
+- Garage at 123 Main St. Employee rate: $100/month (pre-tax payroll deduction).
+- Visitor parking: first-come, first-served.
+
+6. KITCHEN
+- Complimentary coffee/tea/snacks.
+- Clean up after yourself.
+- Label personal food; unlabeled food discarded on Fridays.
+
+7. NOISE
+- Phone calls in designated quiet rooms.
+- Headphones for music/meetings.
+- Respect focus hours (10 AM – 12 PM daily).
+
+8. SAFETY
+- Emergency exits clearly marked.
+- Fire drills quarterly.
+- Report safety hazards immediately.
+
+9. CLEANING
+Daily cleaning 6 PM – 10 PM. Do not leave personal items on desks overnight.

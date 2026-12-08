@@ -1,0 +1,41 @@
+Company: Acme Corporation
+Policy ID: SL-005
+Title: Sales Territory Rules
+Effective Date: 2025-02-01
+Owner: Sales Operations
+Contact: sales-ops@acme-corp.com
+
+1. TERRITORY CARVING
+Territories based on:
+- Geographic region (NA, EMEA, APAC, LATAM)
+- Vertical (Financial Services, Healthcare, SaaS)
+- Company size (SMB, Mid-Market, Enterprise)
+- Named accounts (top 200 accounts have named AEs)
+
+2. NAMED ACCOUNTS
+Top 200 customers and prospects are "named" and assigned to specific AEs. No other AE may work these accounts.
+
+3. HOUSE ACCOUNTS
+Unnamed accounts belong to "house." First-touch rules apply — first AE to log activity within 30 days owns the account.
+
+4. TERRITORY CHANGES
+Annual territory reshuffle every January 15. Mid-year changes possible for:
+- Promotions
+- Departures
+- New market launches
+
+5. SPLITS
+Cross-territory deals require:
+- Both AEs agree in writing (email)
+- Split logged in Salesforce
+- VP approval if split disputed
+
+6. GEOGRAPHIC EXCEPTIONS
+- Global customers: AE in HQ region owns, with local AE support
+- Remote-only customers: no geographic restriction
+
+7. DISPUTES
+Submit via sales-ops@acme-corp.com within 30 days. VP Sales resolves within 10 business days.
+
+8. OVERLAP PROTECTION
+If AE-A has been working an account and AE-B is newly assigned, AE-A retains ownership for 90 days.

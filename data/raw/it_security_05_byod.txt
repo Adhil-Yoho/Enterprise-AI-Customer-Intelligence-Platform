@@ -1,0 +1,42 @@
+Company: Acme Corporation
+Policy ID: IT-005
+Title: Bring Your Own Device (BYOD) Policy
+Effective Date: 2025-03-01
+Owner: Information Security
+Contact: it-help@acme-corp.com
+
+1. ELIGIBILITY
+Employees with 6+ months tenure may enroll personal devices for work access. Enrollment is voluntary.
+
+2. APPROVED DEVICES
+- iOS 16 or later
+- Android 13 or later
+- Windows 10/11 (MacOS for select roles)
+Devices must be less than 5 years old.
+
+3. MDM ENROLLMENT
+All BYOD devices must enroll in Intune MDM. Required controls:
+- Screen lock (PIN/biometric)
+- Full-disk encryption
+- OS updates within 30 days of release
+- Remote wipe for company data (containerized)
+
+4. SEPARATION OF DATA
+Company data lives in a secure container (Intune-managed apps). Personal data remains private and unmanaged.
+
+5. STIPEND
+Employees enrolled in BYOD receive a $50/month device stipend.
+
+6. SUPPORT
+IT supports only company applications, not personal device hardware or personal apps.
+
+7. EXIT
+Upon termination or exit from BYOD program, company data is remotely wiped. Personal data remains intact.
+
+8. PROHIBITED
+- Rooted or jailbroken devices
+- Devices shared with family members accessing company email
+- Devices with active malware
+
+9. SECURITY INCIDENTS
+Report lost/stolen devices within 1 hour to it-help@acme-corp.com.

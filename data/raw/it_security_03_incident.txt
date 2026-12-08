@@ -1,0 +1,38 @@
+Company: Acme Corporation
+Policy ID: IT-003
+Title: Security Incident Response Plan
+Effective Date: 2025-01-15
+Owner: CISO Office
+Contact: soc@acme-corp.com
+
+1. DEFINITION OF INCIDENT
+Any event that compromises confidentiality, integrity, or availability of systems or data. Examples: phishing, malware, data breach, unauthorized access, DDoS.
+
+2. SEVERITY LEVELS
+SEV-1 (Critical): Active breach, data exfiltration, ransomware. Response: 15 minutes.
+SEV-2 (High): Suspected breach, wide phishing. Response: 1 hour.
+SEV-3 (Medium): Isolated malware, policy violations. Response: 4 hours.
+SEV-4 (Low): Suspicious emails reported, minor vulns. Response: 24 hours.
+
+3. REPORTING
+Report incidents to soc@acme-corp.com or call +1-800-555-0111 (24/7 hotline). Include screenshots and timestamps.
+
+4. RESPONSE PHASES
+Phase 1: Detection & Triage (0–1 hour)
+Phase 2: Containment (within 4 hours for SEV-1/2)
+Phase 3: Eradication & Recovery
+Phase 4: Post-Incident Review (within 10 business days)
+
+5. COMMUNICATIONS
+- Internal: Security team notifies affected users within 1 hour.
+- External: Legal & PR handle customer/media communications.
+- Regulatory: GDPR breach notification within 72 hours; HIPAA within 60 days.
+
+6. EVIDENCE PRESERVATION
+Do not power off devices. Preserve logs, screenshots, and affected files. Forensic team leads investigation.
+
+7. CUSTOMER NOTIFICATION
+Confirmed breaches affecting customer data require notification within 72 hours per GDPR and CCPA.
+
+8. POST-MORTEM
+Blameless post-mortem within 2 weeks. Findings shared with leadership and tracked to closure.

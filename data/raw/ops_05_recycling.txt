@@ -1,0 +1,55 @@
+Company: Acme Corporation
+Policy ID: OPS-005
+Title: Environmental & Sustainability Policy
+Effective Date: 2025-02-01
+Owner: Facilities
+Contact: sustainability@acme-corp.com
+
+1. COMMITMENT
+Acme commits to net-zero emissions by 2040 (Scope 1, 2, and 3).
+
+2. ENERGY
+- 100% renewable electricity in all offices by 2027.
+- Data centers run on 85% renewable (2025 target).
+- LED lighting standard across all facilities.
+
+3. WASTE
+- Zero single-use plastics in offices.
+- Recycling bins in all kitchens and printing areas.
+- E-waste recycled through certified partners (R2 certified).
+- Compost bins in offices with food service.
+
+4. PAPER
+- Printer default: double-sided, black & white.
+- Paper-free meetings (digital agenda and notes).
+- Marketing materials on FSC-certified paper.
+
+5. TRAVEL
+- Prefer virtual meetings over travel when possible.
+- Carbon offsetting for all flights booked through travel portal.
+- EV rental preferred; EV charging available at HQ.
+
+6. PROCUREMENT
+- Vendor sustainability questionnaire required for >$100K purchases.
+- Prefer vendors with science-based targets.
+- Purchase Energy Star certified equipment.
+
+7. OFFICE SUPPLIES
+- Reusable options preferred (coffee cups, cutlery).
+- Refurbished electronics before new.
+- Recycled paper, toner, and furniture.
+
+8. EMPLOYEE ENGAGEMENT
+- Green Team (volunteer) at each office.
+- Annual sustainability challenge.
+- $1,000 annual tax-free transit benefit.
+
+9. REPORTING
+- Annual sustainability report published.
+- Emissions audited annually (Scope 1, 2).
+- Scope 3 progress reported by 2026.
+
+10. GOALS (2025)
+- 30% reduction in energy per employee.
+- 50% reduction in waste to landfill.
+- 100% renewable electricity in US offices.

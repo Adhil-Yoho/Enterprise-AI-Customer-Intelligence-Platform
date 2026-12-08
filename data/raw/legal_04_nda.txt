@@ -1,0 +1,49 @@
+Company: Acme Corporation
+Policy ID: LEG-004
+Title: Non-Disclosure Agreement Guidance
+Effective Date: 2025-02-15
+Owner: Legal
+Contact: legal@acme-corp.com
+
+1. WHEN NDA IS REQUIRED
+- Sharing confidential information with prospects
+- Partner discussions
+- Vendor negotiations
+- M&A conversations
+- Hiring senior executives
+
+2. TYPES
+- Mutual NDA: Preferred for all business relationships.
+- One-way NDA: Only when Acme solely discloses (e.g., customer discovery).
+
+3. STANDARD TERMS
+- Confidentiality duration: 3 years (5 years for tech info).
+- Exclusions: publicly known, independently developed, legally required disclosure.
+- Return/destroy info: on request.
+
+4. PROHIBITED TERMS
+- Non-solicit: avoid (limits future hiring).
+- Non-compete: not permitted for the counterparty.
+- Indemnification for NDA breach: capped at $100K unless CISO approves.
+- Liquidated damages: not accepted.
+
+5. SIGNING AUTHORITY
+- Manager: NDAs with value under $100K
+- Director: up to $500K
+- VP: up to $2M
+- Legal: any amount (final approval)
+
+6. TEMPLATE
+Use Acme's standard NDA template (available in CLM system). Modifications require Legal approval.
+
+7. DURATION LIMITS
+Refuse perpetual NDAs. Maximum 7 years for commercial, 10 years for trade secrets.
+
+8. EXCEPTIONS
+Do not sign competitor NDAs that restrict Acme's core business. Escalate to Legal.
+
+9. RECORD KEEPING
+All signed NDAs stored in CLM (Contract Lifecycle Management) system. Expiration tracked automatically.
+
+10. BREACH RESPONSE
+If breach suspected: notify legal@acme-corp.com within 24 hours. Preserve evidence.

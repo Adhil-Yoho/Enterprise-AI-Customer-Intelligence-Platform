@@ -1,0 +1,47 @@
+Company: Acme Corporation
+Policy ID: SL-002
+Title: Product Pricing & Discounts
+Effective Date: 2025-02-01
+Owner: Revenue Operations
+Contact: pricing@acme-corp.com
+
+1. PRICE TIERS (Annual Subscription)
+
+Tier         | Price/User/Year | Included Users | Features
+Starter      | $600            | 1–25           | Core features
+Professional | $1,200          | 26–100         | + Analytics, SSO
+Enterprise   | $2,400          | 101+           | + Dedicated CSM, SLA
+
+2. DISCOUNT AUTHORITY
+
+Discount | Approver
+0–10%    | AE (auto)
+11–20%   | Sales Manager
+21–30%   | VP of Sales
+31–40%   | CFO
+41%+     | CEO
+
+3. TERM DISCOUNTS
+- 2-year prepaid: 8% additional discount
+- 3-year prepaid: 15% additional discount
+- Multi-year discounts stack with volume tier discounts
+
+4. VOLUME DISCOUNTS
+50–99 users: 5%
+100–249 users: 10%
+250–499 users: 15%
+500+ users: 20%
+
+5. COMPETITIVE DISCOUNTS
+Approved against named competitors (Freshworks, Zendesk, Intercom):
+- Head-to-head displacement: up to 25% off with VP approval
+- Renewal save deal: up to 30% off with VP approval
+
+6. NON-STANDARD TERMS
+Custom payment terms, ramped contracts, or unusual SLAs require Legal review.
+
+7. PRICE INCREASES
+Annual price increases effective January 1 each year (CPI + 3%). Existing contracts locked for duration of term.
+
+8. PUBLISHED PRICING
+Public price list available at pricing.acme-corp.com. Do not share discount schedules externally.

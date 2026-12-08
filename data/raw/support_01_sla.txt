@@ -1,0 +1,47 @@
+Company: Acme Corporation
+Policy ID: SUP-001
+Title: Customer Support Service Level Agreements
+Effective Date: 2025-01-01
+Owner: Customer Support
+Contact: support@acme-corp.com
+
+1. SUPPORT TIERS BY CUSTOMER PLAN
+- Starter: Email only, business hours (9–6 ET)
+- Professional: Email + chat, 9–9 ET, 5 days/week
+- Enterprise: 24/7 email + chat + phone + dedicated CSM
+
+2. RESPONSE TIME SLA
+
+Priority | Starter         | Professional   | Enterprise
+P1 (Critical)| 4 hours    | 2 hours        | 30 minutes
+P2 (High)    | 8 hours    | 4 hours        | 2 hours
+P3 (Medium)  | 24 hours   | 12 hours       | 8 hours
+P4 (Low)     | 48 hours   | 24 hours       | 16 hours
+
+3. PRIORITY DEFINITIONS
+P1: Production down, data loss, security breach.
+P2: Major feature broken, many users affected.
+P3: Single feature issue, workaround exists.
+P4: Cosmetic, questions, enhancement requests.
+
+4. RESOLUTION TARGETS
+P1: 8 hours (Enterprise), 24 hours (others)
+P2: 3 business days
+P3: 7 business days
+P4: Best effort
+
+5. UPTIME SLA
+Enterprise: 99.9% uptime guaranteed. Professional: 99.5%. Starter: 99% (no guarantee).
+
+6. SLA CREDITS
+Enterprise customers receive service credits for breach:
+- 1 min – 1 hour downtime: 5% monthly credit
+- 1 – 4 hours: 10%
+- 4 – 24 hours: 25%
+- > 24 hours: 50%
+
+7. ESCALATION
+Level 1: Support Engineer → Level 2: Senior Engineer → Level 3: Engineering → Level 4: CTO
+
+8. REPORTING
+Monthly SLA reports sent to Enterprise customers by the 5th of each month.

@@ -1,0 +1,47 @@
+Company: Acme Corporation
+Policy ID: SL-006
+Title: Deal Desk & Non-Standard Approvals
+Effective Date: 2025-03-01
+Owner: Deal Desk
+Contact: dealdesk@acme-corp.com
+
+1. DEAL DESK MISSION
+Centralize approvals for non-standard deals, ensuring pricing consistency and compliance.
+
+2. WHEN TO ENGAGE DEAL DESK
+- Discount > 20%
+- Custom payment terms (net 60+)
+- Ramped contracts
+- Non-standard SLAs
+- Multi-year with custom terms
+- Deals > $500K ACV
+
+3. SLA FOR APPROVALS
+- Standard pricing: auto-approved
+- 20% discount: 1 business day
+- 30% discount: 2 business days
+- 40% discount: 3 business days
+- Non-standard terms: 3–5 business days
+
+4. APPROVAL MATRIX
+
+Deal Characteristic            | Approval Level
+Up to 20% discount             | Sales Manager
+20–30% discount                | VP Sales
+30–40% discount                | CFO
+40%+ or custom terms           | CEO
+Non-standard SLA               | VP Support + Legal
+Net 60+ terms                  | CFO
+Deals > $1M ACV                | CEO + CFO
+
+5. SALESFORCE PROCESS
+All approvals requested via Salesforce CPQ. Emails not accepted as approvals.
+
+6. ESCALATION
+If approval stuck, escalate to CRO (Chief Revenue Officer).
+
+7. POST-CLOSE AUDIT
+Deal Desk audits 10% of closed deals monthly for compliance.
+
+8. EXCEPTIONS
+No exceptions to approval thresholds. Discounts given outside authority result in commission clawback.

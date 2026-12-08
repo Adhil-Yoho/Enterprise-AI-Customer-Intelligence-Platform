@@ -1,0 +1,52 @@
+Company: Acme Corporation
+Policy ID: MISC-002
+Title: Office Pet Policy
+Effective Date: 2025-02-01
+Owner: Facilities
+Contact: facilities@acme-corp.com
+
+1. OVERVIEW
+Well-behaved dogs are welcome in designated "pet-friendly" floors at HQ.
+
+2. DESIGNATED FLOORS
+Pet-friendly: Floors 3 and 4 only.
+Pet-free zones: Floors 1, 2, 5+ (allergy-sensitive areas).
+
+3. REQUIREMENTS
+- Dogs must be housebroken.
+- Up-to-date vaccinations (rabies, distemper, parvo).
+- Registration with facilities (photo + vet records).
+- Current on flea/tick prevention.
+- Maximum weight: 40 lbs.
+
+4. RULES
+- Dogs must be leashed in common areas.
+- No dogs in kitchens or cafeterias.
+- Clean up accidents immediately.
+- Do not leave dogs unattended >2 hours.
+- No dogs at desks during customer visits.
+
+5. NOT PERMITTED
+- Cats (allergies)
+- Reptiles
+- Birds
+- Puppies under 6 months
+- Aggressive breeds (per insurance)
+
+6. LIABILITY
+Owner is responsible for any damage or injury caused by their pet. Personal liability applies.
+
+7. ALLERGY ACCOMMODATION
+Employees with allergies may request seat assignment on pet-free floors.
+
+8. COMPLAINTS
+Report concerns to facilities@acme-corp.com. Reviewed case-by-case.
+
+9. REVOCATION
+Privileges revoked for repeated violations. No re-entry for that pet.
+
+10. VISITORS
+Visitor pets not permitted. Service animals always welcome per ADA.
+
+11. REGISTRATION
+Register your pet at facilities.acme-corp.com within 3 days of first visit.

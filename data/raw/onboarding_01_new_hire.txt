@@ -1,0 +1,53 @@
+Company: Acme Corporation
+Policy ID: ONB-001
+Title: New Hire Welcome Guide
+Effective Date: 2025-01-01
+Owner: HR
+Contact: onboarding@acme-corp.com
+
+WELCOME TO ACME!
+
+1. YOUR FIRST WEEK
+Day 1: Orientation, IT setup, HR paperwork, meet your manager.
+Day 2: Security training, product demo, team intros.
+Day 3: Shadow a colleague, first small task.
+Day 4: Meet cross-functional partners.
+Day 5: Week 1 reflection with manager.
+
+2. TOOLS TO SET UP
+- Email (Outlook)
+- Slack
+- Okta SSO
+- Jira
+- GitHub
+- Zoom
+- 1Password
+- Confluence
+
+3. YOUR BUDDY
+You are assigned a buddy (different from your manager) for your first 60 days. Schedule a weekly 1:1 with them.
+
+4. FIRST 30-60-90
+Day 30: Understand the team, products, and customers.
+Day 60: Contribute to a project.
+Day 90: Fully productive member of the team.
+
+5. ADMIN CHECKLIST
+- W-4 and state tax forms
+- Direct deposit
+- I-9 verification (in person by Day 3)
+- Emergency contact
+- Benefits enrollment (within 30 days)
+- Code of Conduct acknowledgment
+
+6. LEARNING
+- Security awareness training (90 min, Week 1)
+- Anti-harassment training (60 min, Week 1)
+- Product training (self-paced, Week 2)
+- Role-specific onboarding (Week 2-4)
+
+7. WEEKLY 1:1 WITH MANAGER
+Scheduled weekly for the first 90 days. Agenda: blockers, learning, feedback.
+
+8. QUESTIONS?
+Ask your manager, buddy, or email onboarding@acme-corp.com.

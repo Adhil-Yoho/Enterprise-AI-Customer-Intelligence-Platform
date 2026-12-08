@@ -1,0 +1,49 @@
+Company: Acme Corporation
+Policy ID: SL-004
+Title: Lead Qualification Framework (BANT+)
+Effective Date: 2025-01-01
+Owner: Sales Enablement
+Contact: enablement@acme-corp.com
+
+1. FRAMEWORK
+Acme uses BANT+ for lead qualification:
+- Budget: Confirmed budget exists
+- Authority: Speaking to decision-maker
+- Need: Clear business pain
+- Timeline: Purchase within 12 months
+- + (Plus): Fit with ideal customer profile (ICP)
+
+2. ICP DEFINITION
+Ideal Customer Profile:
+- Industry: SaaS, Financial Services, Healthcare
+- Size: 100–5,000 employees
+- Revenue: $10M–$500M
+- Tech stack: Has CRM, cloud, ticketing system
+- Pain: Customer support or operations inefficiency
+
+3. LEAD SCORING
+A (Hot): All 5 BANT+ criteria met. Sales-ready.
+B (Warm): 3–4 criteria met. Nurture with SDR.
+C (Cold): 1–2 criteria met. Marketing nurture only.
+D (Disqualified): Does not fit ICP.
+
+4. HANDOFF
+SDR → AE handoff requires:
+- Qualification notes in CRM
+- Confirmed discovery call scheduled
+- Decision-maker identified
+
+5. DISQUALIFICATION
+Leads may be disqualified for:
+- No budget authority
+- No timeline
+- Wrong geography (non-supported)
+- Competitor currently under contract (revisit at renewal)
+
+6. LEAD RESPONSE SLA
+- Hot lead: contact within 1 hour
+- Warm lead: contact within 24 hours
+- Cold lead: within 5 business days
+
+7. PIPELINE STAGES
+Prospect → Qualified → Discovery → Proposal → Negotiation → Closed Won/Lost

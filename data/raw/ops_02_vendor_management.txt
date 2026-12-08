@@ -1,0 +1,49 @@
+Company: Acme Corporation
+Policy ID: OPS-002
+Title: Vendor Management Program
+Effective Date: 2025-02-01
+Owner: Vendor Management Office
+Contact: vmo@acme-corp.com
+
+1. VENDOR CATEGORIES
+- Strategic: >$500K annual spend, core to business.
+- Tactical: $50K–$500K, moderate impact.
+- Transactional: <$50K, easily replaceable.
+
+2. VENDOR LIFECYCLE
+1. Sourcing: RFP or RFQ for new vendors.
+2. Onboarding: Contract, security review, W-9.
+3. Performance Management: Quarterly reviews for strategic.
+4. Renewal: 90-day pre-renewal review.
+5. Termination: Data return, contract close-out.
+
+3. PERFORMANCE METRICS
+- SLA compliance
+- Quality score (survey)
+- Responsiveness (avg ticket TAT)
+- Cost performance
+- Innovation/ideas provided
+
+4. QUARTERLY BUSINESS REVIEWS
+Required for strategic vendors. Attendees: vendor account exec, Acme relationship owner, procurement.
+
+5. SINGLE-VENDOR RISK
+No single vendor may exceed 30% of category spend without CFO approval.
+
+6. CONCENTRATION LIMITS
+- Cloud: max 2 providers per category.
+- SaaS: consolidated where possible.
+
+7. VENDOR SCORECARD
+1–5 rating per metric. Score <3 triggers improvement plan.
+
+8. OFFBOARDING
+- Data export within 30 days.
+- Data deletion certificate within 90 days.
+- Final invoice reconciliation.
+
+9. DISPUTE RESOLUTION
+Escalation path: relationship owner → VMO → Legal → Executive sponsor.
+
+10. APPROVED VENDOR LIST
+Maintained at vendors.acme-corp.com. Reviewed quarterly.

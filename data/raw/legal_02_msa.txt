@@ -1,0 +1,56 @@
+Company: Acme Corporation
+Policy ID: LEG-002
+Title: Master Service Agreement – Key Terms
+Effective Date: 2025-02-01
+Owner: Legal
+Contact: legal@acme-corp.com
+
+1. LIABILITY CAP
+Standard MSA: Aggregate liability capped at 12 months of fees paid.
+Enterprise (custom): 24 months of fees.
+Exclusions: gross negligence, willful misconduct, IP infringement (uncapped).
+
+2. INDEMNIFICATION
+Acme indemnifies customer for:
+- IP infringement claims
+- Data breach caused by Acme negligence
+Customer indemnifies Acme for:
+- Misuse of services
+- Customer content violations
+
+3. WARRANTY
+Standard warranty: Services will materially conform to documentation.
+Disclaimer: No warranty for fitness for a particular purpose.
+
+4. TERM & TERMINATION
+- Initial term: 12 months.
+- Auto-renewal: 12 months unless 60-day notice.
+- Termination for cause: 30-day cure period.
+- Termination for convenience: available for Enterprise at any time with 90-day notice and payment of remaining term.
+
+5. CONFIDENTIALITY
+Mutual NDA. Duration: 5 years post-termination for business info; indefinite for trade secrets.
+
+6. DATA PROCESSING
+DPA incorporated by reference. Standard Contractual Clauses apply for cross-border data.
+
+7. GOVERNING LAW
+State of California (default). UK customers: England & Wales. EU customers: Germany.
+
+8. DISPUTE RESOLUTION
+- Good-faith negotiation (30 days).
+- Mediation (JAMS).
+- Binding arbitration (AAA Commercial Rules).
+
+9. IP OWNERSHIP
+- Acme retains all IP in the platform.
+- Customer owns their data and content.
+- Feedback: Acme may use customer feedback freely.
+
+10. FORCE MAJEURE
+Neither party liable for delays due to events beyond reasonable control. Extended force majeure (>90 days) allows termination.
+
+11. INSURANCE
+- Commercial general liability: $2M per occurrence.
+- Cyber liability: $5M per claim.
+- Professional liability: $5M per claim.

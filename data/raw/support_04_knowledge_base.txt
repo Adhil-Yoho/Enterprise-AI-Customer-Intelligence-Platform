@@ -1,0 +1,55 @@
+Company: Acme Corporation
+Policy ID: SUP-004
+Title: Knowledge Base Style Guide
+Effective Date: 2025-01-01
+Owner: Support Content Team
+Contact: docs@acme-corp.com
+
+1. ARTICLE STRUCTURE
+Every KB article must include:
+- Title (task-oriented, e.g., "How to Reset Your Password")
+- Summary (1 sentence)
+- Prerequisites (if applicable)
+- Step-by-step instructions
+- Screenshots (annotated)
+- Related articles (2–5 links)
+- Last updated date
+
+2. TONE
+- Use active voice.
+- Second person ("you").
+- Contractions okay ("can't" not "cannot").
+- Avoid jargon; define technical terms.
+- Keep sentences under 25 words.
+
+3. FORMATTING
+- Numbered lists for sequential steps.
+- Bullet lists for options.
+- Bold for UI elements ("Click **Save**").
+- Code blocks for CLI commands.
+- Tables for comparisons.
+
+4. SCREENSHOTS
+- PNG, 1440px wide.
+- Red annotation boxes for clickable areas.
+- Alt text required for accessibility.
+- Update screenshots with every UI change.
+
+5. SEARCHABILITY
+- Include keywords in first paragraph.
+- Tag with product area (e.g., "Billing", "API", "Onboarding").
+- Add synonyms in metadata.
+
+6. ARTICLE LIFECYCLE
+- New article: quarterly review.
+- High-traffic article (10K+ views): monthly review.
+- Low-traffic (<100 views/year): archive after 2 years.
+
+7. TRANSLATION
+Top 50 articles translated to: Spanish, French, German, Japanese.
+
+8. CUSTOMER FEEDBACK
+Every article has thumbs-up/down widget. Score below 70% triggers rewrite.
+
+9. STYLE REFERENCES
+Follow Chicago Manual of Style 18th edition.

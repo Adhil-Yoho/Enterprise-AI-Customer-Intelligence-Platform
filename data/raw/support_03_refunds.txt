@@ -1,0 +1,45 @@
+Company: Acme Corporation
+Policy ID: SUP-003
+Title: Refund & Cancellation Policy
+Effective Date: 2025-01-15
+Owner: Finance & Support
+Contact: billing@acme-corp.com
+
+1. STANDARD REFUND WINDOWS
+- Starter & Professional plans: 30-day money-back guarantee from initial purchase.
+- Enterprise plans: no refund, but prorated cancellation allowed.
+
+2. CANCELLATION PROCESS
+- Must be submitted in writing to billing@acme-corp.com.
+- 60 days notice required for Enterprise contracts.
+- Access continues until end of paid period.
+
+3. PRORATED REFUNDS
+Only available for Enterprise plans with 12+ months remaining. Calculation: (Unused months / Total months) × Annual amount × 0.9 (10% early-termination fee).
+
+4. NON-REFUNDABLE ITEMS
+- Setup and onboarding fees
+- Custom development work
+- Add-ons already consumed (training, hours)
+- Renewals already processed (except within 30-day grace)
+
+5. DISPUTED CHARGES
+- 60-day window to dispute any charge.
+- Submit to billing@acme-corp.com with invoice number.
+- Response within 5 business days.
+
+6. DUNNING
+- Day 1 past due: Email reminder.
+- Day 7: Second reminder.
+- Day 15: Account limitation (read-only mode).
+- Day 30: Account suspended.
+- Day 60: Sent to collections.
+
+7. CHARGEBACKS
+Chargebacks without prior contact void the account and trigger collections.
+
+8. DUPLICATE CHARGES
+Refunded within 5 business days upon verification.
+
+9. EXCHANGES
+Plan upgrades are not eligible for refunds, but unused prepaid periods are credited.

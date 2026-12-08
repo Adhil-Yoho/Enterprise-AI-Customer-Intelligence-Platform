@@ -1,0 +1,61 @@
+Company: Acme Corporation
+Policy ID: MISC-003
+Title: Company Swag & Branded Items
+Effective Date: 2025-01-15
+Owner: Brand & Marketing
+Contact: brand@acme-corp.com
+
+1. WELCOME SWAG
+Every new hire receives a welcome kit containing:
+- Acme t-shirt (choose size)
+- Water bottle (reusable)
+- Sticker pack
+- Notebook and pen
+- Welcome card
+
+2. ORDERING PROCESS
+- Orders via brand portal (brand.acme-corp.com).
+- Minimum 5 items per order.
+- Deliver within 10 business days.
+- Bulk orders (>50 items) require marketing approval.
+
+3. CUSTOM SWAG
+Custom items (with team names, event logos) require:
+- Design approval from brand team.
+- 2-week lead time.
+- Budget from team allocation.
+
+4. ALLOWED ITEMS
+- Apparel (shirts, hoodies, hats)
+- Drinkware (bottles, mugs)
+- Tech accessories (mousepads, cables)
+- Stationery (notebooks, pens)
+- Event-specific items (lanyards, badges)
+
+5. NOT ALLOWED
+- Items not approved by brand
+- Knock-off logos
+- Political or religious messaging
+- Anything that violates trademark
+
+6. COST ALLOCATION
+- New hire welcome kit: HR budget
+- Team swag: department budget
+- Customer gifts: Sales budget
+- Event swag: Marketing budget
+
+7. CUSTOMER GIFTS
+- Threshold: $100 per customer per year (per gift policy).
+- High-value gifts (>$100) require approval (see HR-003).
+- Government customers: no gifts.
+
+8. SUSTAINABILITY
+- Prefer sustainable materials (organic cotton, recycled plastic).
+- Avoid single-use plastics.
+- Vendors: certified B-Corp or similar preferred.
+
+9. INTERNATIONAL
+Customs duties paid by Acme. Some items restricted in certain countries—check with Legal.
+
+10. RECYCLING
+Unused swag returned to office for redistribution. Do not discard.

@@ -1,0 +1,49 @@
+Company: Acme Corporation
+Policy ID: SL-007
+Title: Channel Partner Program
+Effective Date: 2025-01-20
+Owner: Partnerships
+Contact: partners@acme-corp.com
+
+1. PARTNER TYPES
+- Resellers: Sell Acme products with margin.
+- Referrals: Introduce customers for referral fee.
+- Technology Partners: Integrate products.
+- MSPs: Managed service providers.
+
+2. TIER STRUCTURE
+
+Tier    | Annual Bookings | Benefits
+Bronze  | $0–$250K        | 15% margin, basic portal
+Silver  | $250K–$1M       | 20% margin, deal reg protection
+Gold    | $1M–$5M         | 25% margin, MDF, joint marketing
+Platinum| $5M+            | 30% margin, dedicated partner manager
+
+3. DEAL REGISTRATION
+Partners must register deals in PRM portal to receive:
+- 90-day protection from direct sales
+- Additional 5% margin protection
+
+4. REFERRAL FEES
+- Qualified lead: $500
+- Closed deal: 10% of first-year ACV
+
+5. MARGIN PAYMENTS
+Paid quarterly, 45 days after quarter close. Clawback for churn < 90 days.
+
+6. PARTNER CERTIFICATIONS
+- Sales certification: 1 per partner annually
+- Technical certification: 2 per partner annually
+- Renewal every 12 months
+
+7. MDF (MARKET DEVELOPMENT FUNDS)
+- Silver: $5K/year
+- Gold: $25K/year
+- Platinum: $100K/year
+MDF requires pre-approval and ROI reporting.
+
+8. CONFLICT RESOLUTION
+Direct vs Partner conflicts resolved by Deal Desk. Registered deals take priority for 90 days.
+
+9. TERMINATION
+30-day written notice required. Partner may not represent Acme after termination.

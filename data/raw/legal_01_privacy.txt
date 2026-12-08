@@ -1,0 +1,53 @@
+Company: Acme Corporation
+Policy ID: LEG-001
+Title: Data Privacy Policy (GDPR & CCPA)
+Effective Date: 2025-01-01
+Owner: Privacy Office
+Contact: privacy@acme-corp.com
+
+1. DATA CONTROLLER
+Acme Corporation, 123 Main Street, San Francisco, CA 94105, USA is the data controller for personal data processed.
+
+2. LAWFUL BASIS (GDPR)
+Acme relies on:
+- Contract: data necessary for service delivery.
+- Legitimate interest: security, fraud prevention.
+- Consent: marketing communications.
+- Legal obligation: tax records, compliance.
+
+3. DATA SUBJECT RIGHTS
+Customers and users may:
+- Access their data (30-day response window)
+- Rectify inaccuracies
+- Erase (right to be forgotten) — subject to legal retention
+- Restrict processing
+- Data portability (machine-readable format)
+- Object to processing
+- Lodge complaint with supervisory authority
+
+4. DATA RETENTION
+- Customer PII: 7 years post-contract
+- Marketing data: 2 years after last engagement
+- Support logs: 24 months
+- Financial records: 7 years
+- HR records: 7 years post-termination
+
+5. INTERNATIONAL TRANSFERS
+EU→US transfers rely on Standard Contractual Clauses (SCCs). Data Processing Agreement required for vendors.
+
+6. BREACH NOTIFICATION
+GDPR: 72 hours to supervisory authority.
+CCPA: "Without unreasonable delay" to affected residents.
+Customer notification: 24 hours to security@acme-corp.com.
+
+7. DATA PROTECTION OFFICER
+DPO: privacy@acme-corp.com
+
+8. SUB-PROCESSORS
+Current list at trust.acme-corp.com. Customers notified 30 days before adding new sub-processors.
+
+9. COOKIES
+Cookie consent banner with granular preferences. Analytics cookies optional.
+
+10. CHILDREN
+Services not intended for users under 16. Any detected accounts deleted.

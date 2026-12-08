@@ -1,0 +1,45 @@
+Company: Acme Corporation
+Policy ID: IT-007
+Title: Backup & Disaster Recovery
+Effective Date: 2025-02-01
+Owner: Infrastructure Team
+Contact: infra@acme-corp.com
+
+1. BACKUP SCOPE
+- Production databases: continuous replication + daily snapshots
+- File storage: daily incremental, weekly full
+- Endpoints (laptops): OneDrive sync (automatic)
+- Email: Microsoft 365 native retention
+
+2. RETENTION
+- Daily backups: 30 days
+- Weekly backups: 90 days
+- Monthly backups: 12 months
+- Yearly backups: 7 years (for compliance data)
+
+3. 3-2-1 RULE
+All critical data: 3 copies, 2 different media, 1 offsite (cloud).
+
+4. ENCRYPTION
+All backups encrypted at rest with AES-256. Keys managed via AWS KMS.
+
+5. RESTORE TESTING
+- Monthly: sample file restore
+- Quarterly: full system restore test
+- Annually: full DR drill
+
+6. RTO / RPO TARGETS
+- Tier 1 systems (payment, auth): RTO 1 hour, RPO 15 min
+- Tier 2 systems (CRM, ticketing): RTO 4 hours, RPO 1 hour
+- Tier 3 systems (internal tools): RTO 24 hours, RPO 8 hours
+
+7. DISASTER DECLARATION
+CISO or CTO declares a disaster. Activates DR plan and war room.
+
+8. RESPONSIBILITIES
+- Application owners: define backup scope
+- Infra team: executes backups
+- Security: audits compliance
+
+9. COMMUNICATION
+DR status posted at status.acme-corp.com.

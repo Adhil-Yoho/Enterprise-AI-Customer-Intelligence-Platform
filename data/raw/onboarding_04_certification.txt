@@ -1,0 +1,57 @@
+Company: Acme Corporation
+Policy ID: ONB-004
+Title: Professional Certification Support
+Effective Date: 2025-03-01
+Owner: Learning & Development
+Contact: certs@acme-corp.com
+
+1. APPROVED CERTIFICATIONS
+Cloud: AWS (SA, DevOps, Security), GCP, Azure
+Data: Databricks, Snowflake, Google Analytics
+PM: PMP, Agile (CSM, PSM)
+Security: CISSP, CISM, CEH, CompTIA Security+
+Finance: CPA, CFA, CMA
+Product: A-CSPO, Pragmatic Marketing
+Data Science: TensorFlow Developer, ML Engineer
+
+2. FUNDING
+Covered from annual L&D budget ($2,500) plus:
+- Exam fees fully reimbursed.
+- Study materials up to $500.
+- Prep courses up to $1,500.
+- Travel to exam center (if required).
+
+3. BONUS STRUCTURE
+- Foundational certs: $500 bonus
+- Professional certs: $1,000 bonus
+- Expert/architect certs: $2,000 bonus
+Paid on next payroll cycle after passing.
+
+4. STUDY TIME
+Up to 8 paid hours/month (approved by manager).
+
+5. AGREEMENT
+For certifications >$1,000 total cost, employee agrees to remain with Acme for 12 months post-certification. Pro-rated repayment if leaving early.
+
+6. ATTEMPT POLICY
+- First attempt: fully covered.
+- Second attempt: covered if first failed by <10%.
+- Third+ attempts: employee-paid.
+
+7. RE-CERTIFICATION
+Renewal fees covered for active certifications required by role.
+
+8. APPROVAL PROCESS
+1. Submit request in learning portal.
+2. Manager approval (work relevance).
+3. L&D approval (budget + eligibility).
+4. Enroll and complete within 6 months.
+
+9. REPORTING
+- Completion tracked in learning management system.
+- Annual report of certifications earned.
+
+10. RECOGNITION
+Certs displayed on internal directory and celebrated at all-hands.
+
+Contact certs@acme-corp.com with questions.

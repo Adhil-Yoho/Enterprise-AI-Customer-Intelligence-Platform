@@ -1,0 +1,122 @@
+[
+  {
+    "id": "HR001",
+    "question": "How many days of annual PTO are provided under the PTO and Leave Policy?",
+    "ground_truth": "The PTO and Leave Policy states that employees receive 15 days of annual PTO per year.",
+    "source_file": "01_PTO_and_Leave_Policy.pdf"
+  },
+  {
+    "id": "HR002",
+    "question": "How much annual PTO does an employee accrue each month under the PTO and Leave Policy?",
+    "ground_truth": "The PTO and Leave Policy states that employees accrue 1.25 days of PTO per month.",
+    "source_file": "01_PTO_and_Leave_Policy.pdf"
+  },
+  {
+    "id": "HR003",
+    "question": "What annual PTO entitlement applies after five years of employment?",
+    "ground_truth": "The PTO and Leave Policy states that employees receive 20 days of annual PTO after five years of employment.",
+    "source_file": "01_PTO_and_Leave_Policy.pdf"
+  },
+  {
+    "id": "HR004",
+    "question": "How many unused PTO days can employees carry over?",
+    "ground_truth": "The PTO and Leave Policy allows employees to carry over a maximum of five unused PTO days.",
+    "source_file": "01_PTO_and_Leave_Policy.pdf"
+  },
+  {
+    "id": "HR005",
+    "question": "How many sick leave days are provided in the PTO and Leave Policy?",
+    "ground_truth": "The PTO and Leave Policy states that employees receive seven sick leave days.",
+    "source_file": "01_PTO_and_Leave_Policy.pdf"
+  },
+  {
+    "id": "HR006",
+    "question": "How long is the probation period for new employees?",
+    "ground_truth": "The New Hire Onboarding Guide specifies a 90-day probation period.",
+    "source_file": "02_New_Hire_Onboarding_Guide.pdf"
+  },
+  {
+    "id": "HR007",
+    "question": "When do new employees become eligible for benefits?",
+    "ground_truth": "The New Hire Onboarding Guide states that benefits are available from the first day of employment.",
+    "source_file": "02_New_Hire_Onboarding_Guide.pdf"
+  },
+  {
+    "id": "HR008",
+    "question": "When can new employees begin accruing PTO, and is the accrual retroactive?",
+    "ground_truth": "The New Hire Onboarding Guide states that PTO accrual begins after the 90-day probation period and is retroactive to the employee's start date.",
+    "source_file": "02_New_Hire_Onboarding_Guide.pdf"
+  },
+  {
+    "id": "HR009",
+    "question": "When are the new employee check-ins scheduled?",
+    "ground_truth": "The New Hire Onboarding Guide specifies check-ins at 30 days and 60 days.",
+    "source_file": "02_New_Hire_Onboarding_Guide.pdf"
+  },
+  {
+    "id": "HR010",
+    "question": "What is the remote-work arrangement for new employees during onboarding?",
+    "ground_truth": "The New Hire Onboarding Guide states that remote work requires agreement with the employee's manager.",
+    "source_file": "02_New_Hire_Onboarding_Guide.pdf"
+  },
+  {
+    "id": "HR011",
+    "question": "How many days per week may employees work remotely under the Remote Work Policy?",
+    "ground_truth": "The Remote Work Policy allows up to three remote-work days per week with manager approval.",
+    "source_file": "03_Remote_Work_Policy.pdf"
+  },
+  {
+    "id": "HR012",
+    "question": "How many days per week must employees generally work on-site?",
+    "ground_truth": "The Remote Work Policy generally requires at least two on-site days per week, unless the department head formally approves a fully remote arrangement.",
+    "source_file": "03_Remote_Work_Policy.pdf"
+  },
+  {
+    "id": "HR013",
+    "question": "What are the core working hours under the Remote Work Policy?",
+    "ground_truth": "The Remote Work Policy specifies core working hours from 10 AM to 3 PM.",
+    "source_file": "03_Remote_Work_Policy.pdf"
+  },
+  {
+    "id": "HR014",
+    "question": "What security practices must employees follow when working remotely?",
+    "ground_truth": "Employees must use VPN and password security practices and must not store or access confidential company data on personal devices.",
+    "source_file": "03_Remote_Work_Policy.pdf"
+  },
+  {
+    "id": "HR015",
+    "question": "When are receipts required for remote-work expenses?",
+    "ground_truth": "The Remote Work Policy requires approval for expenses and receipts for expenses over $25.",
+    "source_file": "03_Remote_Work_Policy.pdf"
+  },
+  {
+    "id": "HR016",
+    "question": "Which insurance benefits are available from the first day of employment?",
+    "ground_truth": "The Employee Benefits Overview states that medical, dental, and vision benefits are available from the first day of employment.",
+    "source_file": "04_Employee_Benefits_Overview.pdf"
+  },
+  {
+    "id": "HR017",
+    "question": "What portion of the employee-only medical insurance premium does the company pay?",
+    "ground_truth": "The Employee Benefits Overview states that the company pays 80 percent of the employee-only medical premium.",
+    "source_file": "04_Employee_Benefits_Overview.pdf"
+  },
+  {
+    "id": "HR018",
+    "question": "When can employees participate in the 401(k) plan, and what matching contribution is offered?",
+    "ground_truth": "The Employee Benefits Overview states that employees become eligible for the 401(k) plan after 30 days and receive a 100 percent company match on contributions up to 4 percent.",
+    "source_file": "04_Employee_Benefits_Overview.pdf"
+  },
+  {
+    "id": "HR019",
+    "question": "What holiday and wellness benefits are provided?",
+    "ground_truth": "The Employee Benefits Overview lists 11 holidays, two floating holidays, and a $300 wellness benefit.",
+    "source_file": "04_Employee_Benefits_Overview.pdf"
+  },
+  {
+    "id": "HR020",
+    "question": "What does the Code of Conduct say about confidentiality and retaliation?",
+    "ground_truth": "The Code of Conduct requires employees to protect confidential information during and after employment. It also provides for a confidential hotline and prohibits retaliation.",
+    "source_file": "05_Code_of_Conduct.pdf"
+  }
+]

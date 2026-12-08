@@ -1,0 +1,44 @@
+Company: Acme Corporation
+Policy ID: SL-003
+Title: Customer Renewal Policy
+Effective Date: 2025-01-15
+Owner: Customer Success
+Contact: cs@acme-corp.com
+
+1. RENEWAL TIMELINE
+- 180 days before renewal: CSM notified in CRM.
+- 120 days before: Health check and QBR scheduled.
+- 90 days before: Renewal proposal sent to customer.
+- 60 days before: Escalation if no response.
+- 30 days before: Final follow-up.
+
+2. AUTO-RENEWAL
+Standard contracts auto-renew unless customer gives 60 days written notice of non-renewal.
+
+3. RENEWAL DISCOUNTS
+- Renewal at same tier, no changes: 5% loyalty discount.
+- Renewal with expansion: standard tier discount + 5% loyalty.
+- Multi-year renewal: additional term discount per SL-002.
+
+4. RENEWAL RISK TIERS
+Green: Healthy usage, no tickets, high NPS. Renewal expected.
+Yellow: Declining usage or 2+ open issues. Requires QBR.
+Red: Low usage, exec sponsor left, competitor mentioned. Requires save plan.
+
+5. SAVE PLAYS
+For at-risk renewals:
+- Discount up to 30% (VP approval)
+- Free add-ons (analytics, training)
+- Executive sponsor engagement
+- Custom success plan
+
+6. UPGRADE PATHS
+At renewal, offer upgrade to next tier with 3-month free trial of new features.
+
+7. CHURN SAVE
+If customer intends to churn: trigger CSM escalation within 24 hours. VP-led save attempt within 7 days.
+
+8. RENEWAL OWNERSHIP
+- Enterprise: CSM + AE (dual).
+- Professional: CSM.
+- Starter: Inside Sales.

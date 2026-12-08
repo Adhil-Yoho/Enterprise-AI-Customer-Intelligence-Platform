@@ -1,0 +1,47 @@
+Company: Acme Corporation
+Policy ID: SUP-002
+Title: Support Ticket Escalation Matrix
+Effective Date: 2025-02-01
+Owner: Customer Support
+Contact: support@acme-corp.com
+
+1. ESCALATION TRIGGERS
+Automatic escalation when:
+- SLA breached by 25%
+- Customer requests escalation
+- 3+ reopenings on same ticket
+- Executive-level customer contact
+- Security or data-loss implication
+
+2. ESCALATION LEVELS
+
+L1 Support Engineer: Handles standard tickets. Escalates if beyond L1 scope.
+
+L2 Senior Support: Complex issues, deep product knowledge. Escalates to engineering after 2 troubleshooting cycles.
+
+L3 Engineering: Root-cause investigation, code fixes. Engages product team for design issues.
+
+L4 CTO: Critical enterprise-impacting issues, sustained outages.
+
+3. ESCALATION PROCESS
+Step 1: Agent requests escalation via ticket tag (e.g., "escalate-L2").
+Step 2: L2 engineer acknowledges within 30 minutes.
+Step 3: Customer notified of escalation and expected timeline.
+Step 4: Escalation ticket tracked in the "war room" channel.
+Step 5: Post-resolution RCA sent to customer within 5 business days.
+
+4. SEVERITY DEFINITIONS
+SEV-1: Total outage, 100+ customers affected, data loss. Trigger: War room, 24/7 response.
+SEV-2: Major degradation, workaround limited. Response: 1 hour.
+SEV-3: Minor degradation. Response: same business day.
+
+5. CUSTOMER COMMUNICATION
+- Every 30 min for SEV-1
+- Every 2 hours for SEV-2
+- Daily for SEV-3
+
+6. RCA TEMPLATE
+Root cause, timeline, impact, remediation, prevention steps.
+
+7. POST-ESCALATION REVIEW
+All SEV-1 and SEV-2 escalations reviewed weekly by Director of Support.

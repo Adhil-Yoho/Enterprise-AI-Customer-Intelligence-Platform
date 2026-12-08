@@ -1,0 +1,51 @@
+Company: Acme Corporation
+Policy ID: SUP-005
+Title: Live Chat Support Guidelines
+Effective Date: 2025-02-15
+Owner: Support Operations
+Contact: support-ops@acme-corp.com
+
+1. CHAT COVERAGE
+- Starter: No chat.
+- Professional: 9 AM – 9 PM ET, Mon–Fri.
+- Enterprise: 24/7.
+
+2. CONCURRENT CHATS
+- Maximum 3 concurrent chats per agent (Professional).
+- Maximum 2 for complex issues.
+
+3. FIRST RESPONSE TIME
+- Target: 60 seconds.
+- Hard SLA: 3 minutes (Professional), 1 minute (Enterprise).
+
+4. CHAT ETIQUETTE
+- Greet by name: "Hi [Name], how can I help?"
+- Never leave a chat idle over 2 minutes without an update.
+- Confirm understanding before closing.
+- Use a friendly but professional tone.
+
+5. CANNED RESPONSES
+Use canned responses for:
+- Greetings
+- Common troubleshooting steps
+- Ending (survey request)
+Do not use canned responses for complex issues.
+
+6. ESCALATION FROM CHAT
+Escalate to ticket if:
+- Issue requires investigation > 15 minutes
+- Customer needs a follow-up
+- Chat goes over 30 minutes
+- Sensitive account action needed
+
+7. CHAT TRANSCRIPTS
+Sent to customer email after chat. Retained for 24 months.
+
+8. CSAT SURVEY
+Triggered at end of every chat. Target: 4.5/5. Agents below 4.2 reviewed by manager.
+
+9. PROHIBITED
+- Sharing personal info (agent's)
+- Making promises outside policy
+- Closing chat without confirmation
+- Using emojis (except 🙂 in greetings)

@@ -1,0 +1,51 @@
+Company: Acme Corporation
+Policy ID: ONB-002
+Title: Buddy Program Guidelines
+Effective Date: 2025-02-01
+Owner: HR / People Ops
+Contact: people@acme-corp.com
+
+1. PURPOSE
+The buddy program pairs new hires with experienced colleagues to accelerate onboarding and social integration.
+
+2. ROLE OF BUDDY
+- Weekly check-ins (30 min) for first 60 days.
+- Answer questions about tools, processes, culture.
+- Introduce to cross-functional colleagues.
+- Share unwritten rules and norms.
+- Provide safe space to ask "silly" questions.
+
+3. WHAT BUDDY IS NOT
+- Not a manager (feedback on performance goes to manager).
+- Not a trainer (formal training separate).
+- Not a therapist (direct personal issues to EAP).
+
+4. ELIGIBILITY
+- 6+ months tenure at Acme.
+- Good performance rating.
+- Nominated by manager or team lead.
+- Complete buddy training (1 hour).
+
+5. TIME COMMITMENT
+2–3 hours per week for first month, 1 hour/week for second month.
+
+6. INCENTIVES
+Buddies receive $500 bonus upon new hire completing 90-day probation.
+
+7. MATCHING
+HR matches buddy based on team, role, and location. Avoid matching with the direct manager.
+
+8. WEEKLY AGENDA TEMPLATE
+- What went well this week?
+- What's confusing or frustrating?
+- Any blockers I can help with?
+- One question about Acme culture/process.
+
+9. FEEDBACK
+Buddies provide feedback to HR on onboarding effectiveness via survey at Day 30 and 90.
+
+10. OPT-OUT
+Buddies can opt out after completion of one engagement. Notify HR 2 weeks in advance.
+
+11. SUPPORT
+Contact people@acme-corp.com for buddy program questions.

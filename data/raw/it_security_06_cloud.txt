@@ -1,0 +1,44 @@
+Company: Acme Corporation
+Policy ID: IT-006
+Title: Cloud Services Approval Process
+Effective Date: 2025-01-10
+Owner: Cloud Security
+Contact: cloud-security@acme-corp.com
+
+1. PURPOSE
+Ensure all SaaS/cloud services follow security, privacy, and procurement standards before use.
+
+2. APPROVED SERVICES
+Pre-approved services (no review needed):
+- Microsoft 365, Google Workspace (Business)
+- Slack, Zoom, Teams
+- GitHub, GitLab
+- AWS, Azure, GCP (via IT provisioning)
+
+3. REQUEST PROCESS
+For any unapproved service:
+Step 1: Submit request at cloud-security.acme-corp.com
+Step 2: Security review (5 business days)
+Step 3: Legal review of contract & DPA (3 business days)
+Step 4: Procurement handles pricing
+Step 5: IT provisions SSO
+
+4. REVIEW CRITERIA
+- Data residency (must be US/EU for restricted data)
+- SOC 2 Type II certification
+- Encryption at rest and in transit
+- SSO/SAML support
+- Audit logging capability
+- Data deletion guarantees
+
+5. RESTRICTED DATA
+Services processing PII or RESTRICTED data require additional approval from CISO and Legal.
+
+6. SHADOW IT
+Use of unapproved cloud services is prohibited. Usage may be blocked by network policy.
+
+7. RENEWALS
+Annual review. Auto-renewals must be re-approved if data scope changes.
+
+8. OFFBOARDING
+When terminating a cloud service, ensure data export and verified deletion.

@@ -1,0 +1,42 @@
+Company: Acme Corporation
+Policy ID: IT-008
+Title: Third-Party Vendor Security Requirements
+Effective Date: 2025-01-01
+Owner: Vendor Risk Management
+Contact: vendor-risk@acme-corp.com
+
+1. TIER DEFINITIONS
+Tier 1: Critical (access to customer data, core systems)
+Tier 2: Important (internal data, moderate access)
+Tier 3: Low (marketing, no data access)
+
+2. DUE DILIGENCE BY TIER
+Tier 1: Full security questionnaire (200 questions), SOC 2 review, on-site visit, annual re-assessment
+Tier 2: Standard questionnaire (75 questions), SOC 2 review, biennial re-assessment
+Tier 3: Attestation form only
+
+3. CONTRACT REQUIREMENTS
+All Tier 1 and Tier 2 contracts must include:
+- Right to audit
+- Breach notification within 72 hours
+- Data return/deletion within 90 days of termination
+- Insurance (cyber liability min $5M)
+- Standard data processing addendum (DPA)
+
+4. SOC 2 REQUIREMENT
+Tier 1 vendors must provide SOC 2 Type II (not Type I) annually. No exceptions.
+
+5. SUBCONTRACTORS
+Vendors must disclose subcontractors processing Acme data. Approval required for changes.
+
+6. BREACH NOTIFICATION
+Vendors must notify security@acme-corp.com within 24 hours of confirmed breach, 72 hours for suspected.
+
+7. MONITORING
+Continuous monitoring via BitSight. Scores below 700 trigger review.
+
+8. TERMINATION
+Data deletion certificate required within 90 days. Audit trail retained 3 years.
+
+9. EXCEPTIONS
+CISO approval required for any exception. Documented with risk acceptance.

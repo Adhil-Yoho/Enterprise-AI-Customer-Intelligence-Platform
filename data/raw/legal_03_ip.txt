@@ -1,0 +1,51 @@
+Company: Acme Corporation
+Policy ID: LEG-003
+Title: Intellectual Property Guidelines
+Effective Date: 2025-01-01
+Owner: Legal
+Contact: ip@acme-corp.com
+
+1. OWNERSHIP OF WORK PRODUCT
+All work created by employees during employment belongs to Acme per standard employment agreement. This includes code, documents, designs, and inventions.
+
+2. INVENTIONS
+- Employees must disclose inventions related to company business.
+- Patents assigned to Acme.
+- Employees receive $1,000 bonus per patent granted.
+
+3. OPEN SOURCE
+- Allowed licenses: MIT, Apache 2.0, BSD.
+- Restricted licenses (require legal review): GPL, LGPL, AGPL.
+- Prohibited: Unlicensed code, CC-BY-NC for commercial use.
+- All dependencies tracked in Snyk/BlackDuck.
+
+4. THIRD-PARTY IP
+Do not incorporate third-party content without license. Screenshots require permission.
+
+5. TRADEMARKS
+- "Acme" wordmark and logo registered in US, EU, UK.
+- Use only as approved in brand guidelines.
+- Do not alter logo or colors.
+
+6. COPYRIGHT
+- All website and marketing content is copyright Acme.
+- DMCA agent: dmca@acme-corp.com.
+- Notice-and-takedown for infringement.
+
+7. TRADE SECRETS
+Trade secrets require protection:
+- Access on need-to-know.
+- NDAs required.
+- Exit interviews confirm return of confidential materials.
+
+8. ASSIGNMENT
+Employees assign all IP to Acme except inventions made entirely on personal time, without company resources, unrelated to business.
+
+9. PRIOR ART
+Employees must disclose prior inventions when joining to exclude from assignment.
+
+10. LITIGATION
+IP disputes handled by legal. Employees must not discuss externally.
+
+11. SOFTWARE PIRACY
+Never install unlicensed software. Use of pirated software is grounds for termination.

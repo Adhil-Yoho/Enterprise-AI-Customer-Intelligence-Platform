@@ -1,0 +1,5 @@
+services:
+  api:
+    volumes:
+      - ./src:/app/src
+      - ./frontend:/app/frontend

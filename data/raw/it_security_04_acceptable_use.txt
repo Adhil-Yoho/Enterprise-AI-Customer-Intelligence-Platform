@@ -1,0 +1,41 @@
+Company: Acme Corporation
+Policy ID: IT-004
+Title: Acceptable Use of IT Resources
+Effective Date: 2025-01-01
+Owner: IT Department
+Contact: it-help@acme-corp.com
+
+1. SCOPE
+This policy applies to all company-issued devices, cloud services, networks, and accounts.
+
+2. PERMITTED USE
+Company IT resources are provided for business purposes. Incidental personal use is permitted provided it:
+- Does not interfere with work
+- Does not consume excessive bandwidth
+- Does not violate any other policy
+
+3. PROHIBITED ACTIVITIES
+- Accessing illegal content (child exploitation, terrorism, etc.)
+- Downloading pirated software or media
+- Cryptocurrency mining
+- Running unauthorized servers or P2P software
+- Sharing credentials
+- Using unlicensed software
+- Circumventing security controls
+
+4. SOCIAL MEDIA
+Employees may use social media on company devices during breaks. Do not disclose confidential information or speak on behalf of Acme without PR approval.
+
+5. EMAIL USE
+- Do not auto-forward company email to personal accounts.
+- Email is not private; company may monitor for security.
+- Use caution with attachments and links.
+
+6. SOFTWARE INSTALLATION
+Only approved software may be installed. Whitelist: Chrome, Firefox, Office 365, Slack, Zoom, VS Code. Request new software at it-help@acme-corp.com.
+
+7. BACKUP
+All documents must be stored in OneDrive/SharePoint, not on local drives. Personal drives are not backed up.
+
+8. VIOLATIONS
+Investigations may include monitoring and review of device activity. Violations may lead to account termination and disciplinary action.

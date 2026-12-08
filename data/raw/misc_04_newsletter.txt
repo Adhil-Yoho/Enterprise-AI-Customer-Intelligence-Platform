@@ -1,0 +1,60 @@
+Company: Acme Corporation
+Policy ID: MISC-004
+Title: Internal Communications & Newsletters
+Effective Date: 2025-02-10
+Owner: Internal Comms
+Contact: internal-comms@acme-corp.com
+
+1. PUBLICATION SCHEDULE
+- Weekly: "Acme Weekly" (Friday, 10 AM PT).
+- Monthly: "Leadership Update" (first Monday).
+- Quarterly: "All-Hands Recap" and "Town Hall".
+- Ad-hoc: Major announcements within 24 hours.
+
+2. CONTENT SOURCES
+- Leadership updates
+- Product launches
+- Customer wins
+- Employee spotlights
+- HR reminders
+- Office events
+- Industry news commentary
+
+3. SUBMISSION PROCESS
+Submit to internal-comms@acme-corp.com by Wednesday 5 PM PT for Friday edition. Include:
+- Title
+- 100-200 word body
+- Author and team
+- Photo (optional)
+- CTA or deadline
+
+4. APPROVAL
+- Standard items: Internal Comms team.
+- Sensitive (financial, personnel): Legal + HR.
+- Executive-level: CEO chief of staff.
+
+5. CHANNELS
+- Email: all@acme-corp.com (weekly digest)
+- Slack: #announcements, #acme-weekly
+- Intranet: insiders.acme-corp.com
+- Video: quarterly all-hands
+
+6. TONE
+- Professional but warm.
+- Concise: aim for 3-minute read.
+- Positive framing even for challenges.
+- Employee-centric (use "we" and "you").
+
+7. ACCESSIBILITY
+- Alt text for all images.
+- Video captions always.
+- Plain language (6th grade reading level for broad announcements).
+
+8. ARCHIVE
+All communications stored in intranet. Searchable by year and category.
+
+9. FEEDBACK
+Monthly feedback survey. Open rate target: 55%. Click-through target: 25%.
+
+10. EXTERNAL COMMUNICATIONS
+All external communications (press, social, customer emails) go through Marketing team. Employees must not speak on behalf of Acme without PR approval.

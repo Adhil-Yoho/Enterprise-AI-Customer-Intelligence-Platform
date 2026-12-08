@@ -1,0 +1,41 @@
+Company: Acme Corporation
+Policy ID: IT-002
+Title: Data Classification & Handling
+Effective Date: 2025-02-01
+Owner: Information Security Team
+Contact: security@acme-corp.com
+
+1. CLASSIFICATION LEVELS
+Level 1 – PUBLIC: Marketing materials, press releases. No restrictions.
+Level 2 – INTERNAL: Internal emails, most documents. Share only with employees.
+Level 3 – CONFIDENTIAL: Customer data, contracts, financials. Need-to-know basis.
+Level 4 – RESTRICTED: PII, PHI, source code, trade secrets. Strict controls.
+
+2. HANDLING MATRIX
+
+Level | Storage        | Sharing             | Transmission
+1     | Anywhere       | Anyone              | No encryption needed
+2     | Company drives | Employees only      | TLS required
+3     | Encrypted      | Signed NDA required | TLS + encryption
+4     | Encrypted vault| CISO approval       | TLS + 256-bit AES
+
+3. PII DEFINITION
+Personally Identifiable Information includes: name, email, phone, address, SSN, date of birth, biometric data, IP addresses.
+
+4. DATA RETENTION
+- Customer data: 7 years post-contract
+- Employee records: 7 years post-termination
+- Logs: 90 days
+- Backups: 30 days rolling
+
+5. DESTRUCTION
+Restricted data must be securely destroyed with certificates of destruction. Contact it-help@acme-corp.com.
+
+6. DATA LOSS PREVENTION
+DLP software monitors outbound email and web traffic. Violations are logged and escalated.
+
+7. THIRD-PARTY SHARING
+Any data sharing with vendors requires a signed Data Processing Agreement (DPA) approved by Legal.
+
+8. QUESTIONS
+Contact security@acme-corp.com.

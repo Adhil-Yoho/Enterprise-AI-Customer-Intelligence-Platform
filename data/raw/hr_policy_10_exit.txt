@@ -1,0 +1,37 @@
+Company: Acme Corporation
+Policy ID: HR-010
+Title: Employee Exit & Offboarding
+Effective Date: 2025-01-20
+Owner: HR Operations
+Contact: hr@acme-corp.com
+
+1. NOTICE PERIOD
+- Individual contributors: 30 days
+- Managers: 60 days
+- Directors/VPs: 90 days
+Voluntary resignation must be submitted in writing to the manager and hr@acme-corp.com.
+
+2. KNOWLEDGE TRANSFER
+Departing employees must complete a knowledge transfer document and hand over projects to designated colleagues at least 5 business days before last day.
+
+3. EQUIPMENT RETURN
+All company assets (laptop, phone, badge, keys) must be returned on the last day. Unreturned equipment may be deducted from final pay where legally permitted.
+
+4. FINAL PAY
+Final paycheck includes:
+- Salary through last day
+- Accrued unused vacation (max 5 days)
+- Prorated bonus (if eligible)
+Issued on the next regular payroll cycle or within 30 days as required by state law.
+
+5. EXIT INTERVIEW
+HR conducts a 45-minute exit interview. Participation is voluntary but encouraged.
+
+6. BENEFITS CONTINUATION
+COBRA enrollment information sent within 14 days of last day. 401k remains with the plan provider.
+
+7. NON-COMPETE & CONFIDENTIALITY
+Continues to apply post-employment per signed agreements.
+
+8. ALUMNI NETWORK
+Departed employees join the Acme Alumni program for networking and rehire eligibility.

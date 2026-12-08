@@ -1,0 +1,47 @@
+Company: Acme Corporation
+Policy ID: OPS-004
+Title: Workplace Health & Safety
+Effective Date: 2025-01-01
+Owner: HR & Facilities
+Contact: safety@acme-corp.com
+
+1. COMMITMENT
+Acme is committed to a safe workplace. All employees are responsible for their own safety and the safety of colleagues.
+
+2. EMERGENCY PROCEDURES
+- Fire: activate alarm, use stairs (never elevators), proceed to assembly point.
+- Medical: call 911 for life-threatening events, notify reception.
+- Active threat: Run, Hide, Fight protocol. Emergency line: +1-800-555-0177.
+- Earthquake: Drop, Cover, Hold On.
+
+3. ASSEMBLY POINTS
+- Building A: Parking lot across the street (Lot C).
+- Building B: Front lawn by the flagpole.
+
+4. FIRST AID
+- First aid kits in every kitchen and near elevators.
+- AED devices on floors 1, 3, 5, 7, 10.
+- Trained first-aiders listed on building floor plans.
+
+5. HAZARD REPORTING
+Report hazards to facilities@acme-corp.com or safety@acme-corp.com within 24 hours. Anonymously via ethics hotline.
+
+6. ERGONOMICS
+- Standing desks available on request.
+- Ergonomic assessment for employees with medical need.
+- $1,200 one-time home office stipend.
+
+7. VIOLENCE IN THE WORKPLACE
+Zero tolerance for threats or violence. Report immediately to HR and security.
+
+8. SUBSTANCE ABUSE
+Drug and alcohol use prohibited on premises. Random testing for safety-sensitive roles.
+
+9. MENTAL HEALTH
+Free EAP counseling (6 sessions/year). Mental health days (unlimited with manager approval).
+
+10. INCIDENT INVESTIGATION
+All injuries investigated within 48 hours. Report filed with HR. OSHA recordable events logged.
+
+11. TRAINING
+Annual safety training required. New hires complete within 30 days.

@@ -1,0 +1,54 @@
+Company: Acme Corporation
+Policy ID: LEG-005
+Title: Contract Signature Authority Matrix
+Effective Date: 2025-01-10
+Owner: Legal
+Contact: legal@acme-corp.com
+
+1. AUTHORITY MATRIX
+
+Contract Type           | Approver
+Vendor contract <$10K   | Manager
+Vendor contract $10–50K | Director + Legal
+Vendor contract $50–250K| VP + Legal
+Vendor contract >$250K  | CFO + Legal
+Customer contract <$100K| AE (auto via CPQ)
+Customer contract $100–500K| VP Sales
+Customer contract >$500K| CFO + CRO
+NDA (mutual)            | Manager + Legal
+NDA (one-way Acme)      | Manager
+MSA                     | Legal + VP
+DPA                     | DPO + Legal
+Employment offer        | HR + Manager
+Settlement >$50K        | CEO + Legal
+
+2. E-SIGNATURE
+- DocuSign is the approved e-signature tool.
+- Signatures outside DocuSign require legal approval.
+- Wet signatures for real estate and select international contracts.
+
+3. CLM SYSTEM
+All contracts logged in Ironclad CLM with metadata:
+- Counterparty
+- Value
+- Term
+- Renewal date
+- Owner
+- Data classification
+
+4. RENEWAL TRACKING
+- Auto-renewal alerts 90 days before renewal.
+- Department head notified of renewal decisions.
+- Cancellation requires written notice per contract terms.
+
+5. DELEGATION
+Signature authority may be delegated in writing (email acceptable) to one level below. Cannot skip levels.
+
+6. VOID CONTRACTS
+Contracts signed without authority are voidable by Acme. Employee may be personally liable.
+
+7. INTERNATIONAL
+Local entities sign contracts in their jurisdiction. In-country legal review required.
+
+8. RECORDKEEPING
+All contracts retained 7 years post-expiration.
