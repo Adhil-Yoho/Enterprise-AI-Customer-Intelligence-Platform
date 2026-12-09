@@ -287,6 +287,11 @@ credentials in this template.
 
 From the repository root:
 
+Start the services
+```
+docker compose start
+```
+
 ``` powershell
 docker compose up -d --build
 ```
